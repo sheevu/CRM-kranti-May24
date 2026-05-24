@@ -1,0 +1,19 @@
+{
+  "name": "sudarshan-ai-munshi",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "build:backend": "npm --prefix backend run build",
+    "typecheck:backend": "npm --prefix backend run typecheck",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "typecheck:frontend": "npm --prefix frontend run typecheck",
+    "dev:extension": "npm --prefix extension run dev",
+    "build:extension": "npm --prefix extension run build",
+    "typecheck:extension": "npm --prefix extension run typecheck",
+    "build": "npm run build:backend && npm run build:frontend && npm run build:extension",
+    "typecheck": "npm run typecheck:backend && npm run typecheck:frontend && npm run typecheck:extension"
+  }
+}
+

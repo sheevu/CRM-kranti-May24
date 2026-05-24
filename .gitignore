@@ -1,0 +1,11 @@
+.codex/
+.env/backend.local
+.env/frontend.local
+.env/extension.local
+extension/node_modules
+extension/dist
+extension/release
+backend/node_modules
+backend/dist
+frontend/node_modules
+frontend/dist

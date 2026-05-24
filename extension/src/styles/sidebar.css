@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .sudarshan-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(16, 185, 129, 0.7) transparent;
+  }
+
+  .sudarshan-scrollbar::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  .sudarshan-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .sudarshan-scrollbar::-webkit-scrollbar-thumb {
+    border-radius: 9999px;
+    background: linear-gradient(180deg, rgba(16, 185, 129, 0.7), rgba(5, 150, 105, 0.35));
+  }
+}
+

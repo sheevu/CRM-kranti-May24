@@ -1,0 +1,34 @@
+# Backend runtime
+NODE_ENV=development
+PORT=8080
+APP_NAME=Sudarshan AI Munshi
+
+# Public app URLs
+FRONTEND_URL=http://localhost:5173
+EXTENSION_URL=chrome-extension://YOUR_EXTENSION_ID
+
+# Supabase
+SUPABASE_URL=
+SUPABASE_SERVICE_ROLE_KEY=
+SUPABASE_ANON_KEY=
+
+# OpenAI
+OPENAI_API_KEY=
+OPENAI_MODEL=gpt-4.1-mini
+
+# WhatsApp integration
+# Web-first mode: no provider API required yet.
+WHATSAPP_INTEGRATION_MODE=web-only
+WHATSAPP_API_BASE_URL=
+WHATSAPP_API_TOKEN=
+WHATSAPP_INSTANCE_ID=
+
+# Optional AI/voice services
+ELEVENLABS_API_KEY=
+WHISPER_MODEL=
+
+# Billing / invoices
+GSTIN=
+COMPANY_NAME=
+COMPANY_PHONE=
+COMPANY_EMAIL=

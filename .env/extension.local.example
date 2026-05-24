@@ -1,0 +1,11 @@
+# Extension configuration
+VITE_BACKEND_URL=http://localhost:8080
+VITE_SUPABASE_URL=
+VITE_SUPABASE_ANON_KEY=
+VITE_WHATSAPP_WEB_HOST=https://web.whatsapp.com
+
+# Optional feature flags
+VITE_ENABLE_VOICE_INPUT=true
+VITE_ENABLE_QUICK_INVOICE=true
+VITE_ENABLE_AI_REPLIES=true
+
